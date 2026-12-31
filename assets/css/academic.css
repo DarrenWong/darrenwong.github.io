@@ -88,27 +88,66 @@ img { max-width: 100%; height: auto; border-radius: 6px; }
 .contacts i, .contacts span { font-size: 1.25rem; line-height: 1; }
 .mail { font-family: Mail; }
 .github { font-family: Brands; }
-dl, article {
+dl {
   display: grid;
   grid-template-columns: 165px 1fr;
   gap: 18px 22px;
 }
-.news, article { grid-template-columns: 103px 1fr; row-gap: 12px; }
+.news { grid-template-columns: 103px 1fr; row-gap: 12px; }
 dt { font-size: .94rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .news dt { font-weight: 600; }
 dd { margin: 0; }
-article { margin: 22px 0 28px; font-size: .95rem; color: var(--muted); }
-article h3 { margin: 0 0 5px; line-height: 1.4; }
-article strong { color: var(--ink); }
-aside {
-  align-self: start;
-  background: var(--tint);
+.publication {
+  display: grid;
+  grid-template-columns: 31% minmax(0, 1fr);
+  gap: 28px;
+  margin: 24px 0;
+  color: var(--muted);
+  font-size: .92rem;
+  line-height: 1.5;
+}
+.publication + .publication { border-top: 1px solid var(--rule); padding-top: 25px; }
+.publication h3 { margin: 0; font-size: 1.17rem; line-height: 1.35; }
+.publication strong, .publication p { color: var(--ink); }
+.publication p { margin: 9px 0; font-size: .97rem; }
+.publication figure { margin: 0; align-self: center; text-align: center; }
+.publication img {
+  display: block;
+  background: white;
+  border: 1px solid var(--rule);
+  width: 100%;
+  box-sizing: border-box;
+  cursor: zoom-in;
+}
+.publication figcaption {
+  margin-top: 9px;
   color: var(--accent);
-  border-radius: 4px;
-  text-align: center;
-  font-size: .82rem;
   font-weight: 600;
-  padding: 3px 7px;
+  font-size: .85rem;
+}
+.resources { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.resources details { display: contents; }
+.resources a, .resources summary {
+  padding: 3px 10px;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  font-size: .84rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.resources :is(a, summary):hover, .resources details[open] summary {
+  text-decoration: none;
+  background: var(--tint);
+}
+.resources pre {
+  background: var(--tint);
+  color: var(--ink);
+  margin: 0;
+  padding: 14px;
+  white-space: pre-wrap;
+  font-size: .83rem;
+  user-select: all;
 }
 ul { padding-left: 1.2em; }
 li { margin-bottom: .75em; }
@@ -127,8 +166,9 @@ footer { justify-content: space-between; padding: 20px 0; border-top: 1px solid 
   h1 { font-size: 2rem; }
   h2 { font-size: 1.36rem; gap: 12px; }
   .position { font-size: 1rem; }
-  dl, article { grid-template-columns: 1fr; gap: 4px; }
-  aside { justify-self: start; margin-bottom: 4px; }
+  dl { grid-template-columns: 1fr; gap: 4px; }
+  .publication { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .publication figure { max-width: 420px; justify-self: center; }
   dd { margin-bottom: 10px; }
   .news { grid-template-columns: 76px 1fr; gap: 6px 12px; }
   .news dt { font-size: .87rem; padding-top: 2px; }

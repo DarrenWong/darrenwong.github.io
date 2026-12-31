@@ -33,54 +33,24 @@ redirect_from:
   <dt>Aug 2026</dt>
   <dd>I received the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/award/BestPresentationAward2026.jpg">Best Presentation Award</a> at the CUHK(SZ) × PolyU AI and Intelligent Robotics Workshop.</dd>
   <dt>2026</dt>
-  <dd>I co-chaired workshops at <a href="https://robotmeetsranging.tech/">IEEE ICRA</a> in Vienna and <a href="https://sites.google.com/view/ivurban2026itsc">IEEE ITSC</a> in Naples.</dd>
+  <dd>I co-chaired the 5th <a href="https://sites.google.com/view/ivurban2026itsc">Intelligent Vehicle Meets Urban</a> workshop at IEEE ITSC in Naples, Italy.</dd>
+  <dt>2026</dt>
+  <dd>I co-chaired the 1st <a href="https://robotmeetsranging.tech/">Robot Meets GNSS and Ranging for Seamless Autonomy</a> workshop at IEEE ICRA in Vienna, Austria.</dd>
+  <dt>2026</dt>
+  <dd>I co-chaired the 2nd Research Workshop of the Research Centre for Unmanned Autonomous Systems (RCUAS) in Hong Kong.</dd>
+  <dt>2025</dt>
+  <dd>I co-chaired two workshops at IEEE ITSC in Gold Coast, Australia — the 4th <a href="https://sites.google.com/view/ivurban2025itsc">Intelligent Vehicle Meets Urban</a> and <a href="https://wan300.github.io/itsc/">Multimodal Fusion Enabled Embodied Intelligence of Autonomous Driving</a>.</dd>
+  <dt>2025</dt>
+  <dd>I co-chaired the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/poster/RCUAS_poster.jpg">1st RCUAS Research Workshop</a> in Hong Kong.</dd>
+  <dt>2025</dt>
+  <dd>I co-chaired the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/poster/AI4X.jpg">AI for Intelligent Systems</a> plenary session at the inaugural AI4X International Academic Industry Conference in Wuxi, China.</dd>
   <dt>2025</dt>
   <dd>IEEE Transactions on Instrumentation and Measurement named me an <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/award/TIM2025.png">Outstanding Reviewer</a>.</dd>
   <dt>May 2025</dt>
   <dd>I joined The Hong Kong Polytechnic University as a postdoctoral fellow.</dd>
 </dl>
 
-<h2>Selected Publications <a href="{{ '/publications/' | relative_url }}">View all →</a></h2>
-
-<article>
-  <aside>IROS 2025</aside>
-  <div>
-    <h3><a href="https://doi.org/10.1109/IROS60139.2025.11246475">Roadside GNSS Aided Multi-Sensor Integrated System for Vehicle Positioning in Urban Areas</a></h3>
-    <strong>F. Huang</strong>, Y. Zhong, H. Chen, D. Su, J. Wu, W. Wen, and L.-T. Hsu<br>
-    <em>IEEE/RSJ International Conference on Intelligent Robots and Systems</em>, 2025<br>
-    <a href="https://doi.org/10.1109/IROS60139.2025.11246475">Paper</a> · <a href="https://github.com/DarrenWong/RSG-GLIO-data">Project</a>
-  </div>
-</article>
-
-<article>
-  <aside>IEEE TIM</aside>
-  <div>
-    <h3><a href="https://ieeexplore.ieee.org/document/11015522">Continuous Error Map Aided Adaptive Multi-Sensor Integration for Connected Autonomous Vehicles in Urban Scenarios</a></h3>
-    <strong>F. Huang</strong>, W. Wen, G. Zhang, D. Su, and Y. Huang<br>
-    <em>IEEE Transactions on Instrumentation and Measurement</em>, 2025<br>
-    <a href="https://ieeexplore.ieee.org/document/11015522">Paper</a> · <a href="https://github.com/DarrenWong/continuous_error_map">Code</a>
-  </div>
-</article>
-
-<article>
-  <aside>IEEE TIV</aside>
-  <div>
-    <h3><a href="https://ieeexplore.ieee.org/document/10337805">Dynamic Object-aware LiDAR Odometry Aided by Weightings Optimization in Dense Urban Areas</a></h3>
-    <strong>Feng Huang</strong>, Weisong Wen, J. Zhang, Chaoqun Wang, and Li-Ta Hsu<br>
-    <em>IEEE Transactions on Intelligent Vehicles</em><br>
-    <a href="https://ieeexplore.ieee.org/document/10337805">Paper</a> · <a href="https://github.com/DarrenWong/code_for_dynaLO">Code</a>
-  </div>
-</article>
-
-<article>
-  <aside>NAVIGATION</aside>
-  <div>
-    <h3><a href="https://doi.org/10.33012/navi.602">Hong Kong UrbanNav: An Open-Source Multisensory Dataset for Benchmarking Urban Navigation Algorithms</a></h3>
-    L.-T. Hsu, <strong>F. Huang</strong>, H.-F. Ng, G. Zhang, Y. Zhong, X. Bai, and W. Wen<br>
-    <em>NAVIGATION</em>, 2023<br>
-    <a href="https://doi.org/10.33012/navi.602">Paper</a> · <a href="https://github.com/IPNL-POLYU/UrbanNavDataset">Dataset</a>
-  </div>
-</article>
+{% include featured.html %}
 
 ## Education
 

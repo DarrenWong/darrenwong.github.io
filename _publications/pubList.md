@@ -8,13 +8,17 @@ redirect_from:
 
 See also my [Google Scholar profile]({{ site.author.googlescholar }}).
 
+## Under review
+
+* **Feng Huang**, Qijun Qin, Wei Hu, Kevin Chen, Mengmeng Yang, and Weisong Wen, "Roadside-Aided Drift Correction for Streaming Visual Reconstruction." ([arXiv](https://arxiv.org/abs/2612.48154), [Project](https://github.com/DarrenWong/rsi_recon), [Video](https://youtu.be/1LfM2ltFIs4))
+
 ## Journals
 
 * **Feng Huang**, W. Wen, J. Zhang, and L.-T. Hsu, "Point Wise or Feature Wise? A Benchmark Comparison of Publicly Available Lidar Odometry Algorithms in Urban Canyons," *IEEE Intelligent Transportation Systems Magazine*, doi: 10.1109/MITS.2021.3092731. ([Paper](https://ieeexplore.ieee.org/document/9748891))
 
-* **Feng Huang**, Weisong Wen, J. Zhang, Chaoqun Wang, and Li-Ta Hsu, "Dynamic Object-aware LiDAR Odometry Aided by Weightings Optimization in Dense Urban Areas," *IEEE Transactions on Intelligent Vehicles*, doi: 10.1109/TIV.2023.3338141. ([Paper](https://ieeexplore.ieee.org/document/10337805), [Project](https://github.com/DarrenWong/code_for_dynaLO))
+* **Feng Huang**, Weisong Wen, J. Zhang, Chaoqun Wang, and Li-Ta Hsu, "Dynamic Object-Aware LiDAR Odometry Aided by Joint Weightings Estimation in Urban Areas," *IEEE Transactions on Intelligent Vehicles*, vol. 9, no. 2, pp. 3345–3359, 2024, doi: 10.1109/TIV.2023.3338141. ([Paper](https://ieeexplore.ieee.org/document/10337805), [Project](https://github.com/DarrenWong/code_for_dynaLO))
 
-* **F. Huang**, W. Wen, G. Zhang, D. Su, and Y. Huang, "Continuous Error Map Aided Adaptive Multi-Sensor Integration for Connected Autonomous Vehicles in Urban Scenarios," *IEEE Transactions on Instrumentation and Measurement*, doi: 10.1109/TIM.2025.3573351. ([Paper](https://ieeexplore.ieee.org/document/11015522), [Project](https://github.com/DarrenWong/continuous_error_map))
+* **F. Huang**, W. Wen, G. Zhang, D. Su, and Y. Huang, "Continuous Error Map-Aided Adaptive Multisensor Integration for Connected Autonomous Vehicles in Urban Scenarios," *IEEE Transactions on Instrumentation and Measurement*, doi: 10.1109/TIM.2025.3573351. ([Paper](https://ieeexplore.ieee.org/document/11015522), [Project](https://github.com/DarrenWong/continuous_error_map))
 
 * Hsu, L.-T., **Huang, F.**, Ng, H.-F., Zhang, G., Zhong, Y., Bai, X., and Wen, W. (2023). "Hong Kong UrbanNav: An Open-Source Multisensory Dataset for Benchmarking Urban Navigation Algorithms." *NAVIGATION*, 70(4). https://doi.org/10.33012/navi.602 ([Project](https://github.com/IPNL-POLYU/UrbanNavDataset), 2024 Most Cited Manuscript by the Institute of Navigation)
 

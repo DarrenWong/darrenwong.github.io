@@ -1,0 +1,113 @@
+[
+  {
+    "image": "rsi-recon.png",
+    "label": "Under review",
+    "title": "Roadside-Aided Drift Correction for Streaming Visual Reconstruction",
+    "authors": ["Feng Huang", "Qijun Qin", "Wei Hu", "Kevin Chen", "Mengmeng Yang", "Weisong Wen"],
+    "arxiv": "2612.48154",
+    "year": 2026,
+    "alt": "Roadside LiDAR tracks provide position anchors to correct drift in urban 3D reconstruction.",
+    "summary": "We combine roadside LiDAR tracks with GNSS fixes and camera motion to correct drift in 3D maps built from vehicle video. On two urban drives, the 3D root mean square error fell from 119.15 m to 8.18 m and from 379.48 m to 11.81 m.",
+    "resource": "Project",
+    "project": "https://github.com/DarrenWong/rsi_recon",
+    "video": "1LfM2ltFIs4",
+    "key": "huang2026roadside"
+  },
+  {
+    "image": "iros.png",
+    "label": "IROS 2025",
+    "title": "Roadside GNSS Aided Multi-Sensor Integrated System for Vehicle Positioning in Urban Areas",
+    "authors": [
+      "Feng Huang",
+      "Yihan Zhong",
+      "Hang Chen",
+      "Dongzhe Su",
+      "Jin Wu",
+      "Weisong Wen",
+      "Li-Ta Hsu"
+    ],
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+    "year": 2025,
+    "doi": "10.1109/IROS60139.2025.11246475",
+    "alt": "Roadside and onboard GNSS measurements feed a factor graph alongside LiDAR and inertial data.",
+    "summary": "Which satellite signals can a vehicle trust between tall buildings? We compare roadside and onboard GNSS observations, select measurements in two stages, and combine them with LiDAR and inertial data to estimate the vehicle’s trajectory.",
+    "resource": "Dataset",
+    "project": "https://github.com/DarrenWong/RSG-GLIO-data",
+    "video": "m1f1YiqZQBs",
+    "pages": "2734--2741",
+    "key": "huang2025roadside"
+  },
+  {
+    "image": "tim.jpg",
+    "label": "IEEE TIM 2025",
+    "title": "Continuous Error Map-Aided Adaptive Multisensor Integration for Connected Autonomous Vehicles in Urban Scenarios",
+    "authors": [
+      "Feng Huang",
+      "Weisong Wen",
+      "Guohao Zhang",
+      "Dongzhe Su",
+      "Yulong Huang"
+    ],
+    "venue": "IEEE Transactions on Instrumentation and Measurement",
+    "year": 2025,
+    "doi": "10.1109/TIM.2025.3573351",
+    "alt": "Vehicle and roadside equipment used in the Hong Kong C-V2X experiments.",
+    "summary": "Positioning errors change as a vehicle moves along a street. We use a continuous error map from roadside infrastructure to adjust how much the navigation system trusts each sensor. We tested the approach in Hong Kong during the day and at night.",
+    "resource": "Code",
+    "project": "https://github.com/DarrenWong/continuous_error_map",
+    "video": "6iRHJKm1LQc",
+    "pages": "1--13",
+    "volume": "74",
+    "key": "huang2025continuous"
+  },
+  {
+    "image": "dynalo.png",
+    "label": "IEEE TIV 2024",
+    "title": "Dynamic Object-Aware LiDAR Odometry Aided by Joint Weightings Estimation in Urban Areas",
+    "authors": [
+      "Feng Huang",
+      "Weisong Wen",
+      "Jiachen Zhang",
+      "Chaoqun Wang",
+      "Li-Ta Hsu"
+    ],
+    "venue": "IEEE Transactions on Intelligent Vehicles",
+    "year": 2024,
+    "doi": "10.1109/TIV.2023.3338141",
+    "alt": "DynaLO pipeline for generating traffic scenes and comparing conventional and weighted LiDAR odometry.",
+    "summary": "Moving vehicles can make a LiDAR scan suggest motion that the sensor never made. DynaLO estimates the vehicle’s motion and the weights of scan matches together, reducing the influence of moving objects. The code includes a simulator for testing different traffic conditions.",
+    "resource": "Code",
+    "project": "https://github.com/DarrenWong/code_for_dynaLO",
+    "video": null,
+    "pages": "3345--3359",
+    "volume": "9",
+    "number": "2",
+    "key": "huang2024dynamic"
+  },
+  {
+    "image": "urbannav.png",
+    "label": "NAVIGATION 2023",
+    "title": "Hong Kong UrbanNav: An Open-Source Multisensory Dataset for Benchmarking Urban Navigation Algorithms",
+    "authors": [
+      "Li-Ta Hsu",
+      "Feng Huang",
+      "Hoi-Fung Ng",
+      "Guohao Zhang",
+      "Yihan Zhong",
+      "Xiwei Bai",
+      "Weisong Wen"
+    ],
+    "venue": "NAVIGATION",
+    "year": 2023,
+    "doi": "10.33012/navi.602",
+    "alt": "UrbanNav’s deep urban test route in Whampoa, Hong Kong.",
+    "summary": "UrbanNav pairs raw GNSS, LiDAR, camera and inertial measurements with reference trajectories. Researchers can compare navigation algorithms on the same Hong Kong routes, including streets with dense traffic, short tunnels and tall buildings.",
+    "resource": "Dataset",
+    "project": "https://github.com/IPNL-POLYU/UrbanNavDataset",
+    "video": null,
+    "pages": "navi.602",
+    "volume": "70",
+    "number": "4",
+    "key": "hsu2023urbannav"
+  }
+]
