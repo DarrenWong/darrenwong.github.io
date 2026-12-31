@@ -170,7 +170,7 @@ footer { justify-content: space-between; padding: 20px 0; border-top: 1px solid 
   .publication { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .publication figure { max-width: 420px; justify-self: center; }
   dd { margin-bottom: 10px; }
-  .news { grid-template-columns: 76px 1fr; gap: 6px 12px; }
+  .news { grid-template-columns: 88px 1fr; gap: 6px 12px; }
   .news dt { font-size: .87rem; padding-top: 2px; }
 }
 @media (max-width: 480px) {

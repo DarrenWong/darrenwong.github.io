@@ -14,7 +14,9 @@
     <div class="authors">{% for name in paper.authors %}{% if name == 'Feng Huang' %}<strong>{{ name }}</strong>{% else %}{{ name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
     {% if paper.venue %}<em>{{ paper.venue }}</em>, {{ paper.year }}{% endif %}<div class="resources">
       <a href="{{ paper_url }}">{% if paper.arxiv %}arXiv{% else %}Paper{% endif %}</a>
-      <a href="{{ paper.project }}">{{ paper.resource }}</a>{% if paper.video %}
+      <a href="{{ paper.project }}">{{ paper.resource }}</a>{% if paper.dataset %}
+      <a href="{{ paper.dataset }}">Dataset</a>{% endif %}{% if paper.maps %}
+      <a href="{{ paper.maps }}">CARLA 1.0 Maps</a>{% endif %}{% if paper.video %}
       <a href="https://youtu.be/{{ paper.video }}">Video</a>{% endif %}
       <details>
         <summary>BibTeX</summary>
@@ -24,8 +26,7 @@
   year = &#123;{{ paper.year }}},{% if paper.arxiv %}
   archivePrefix = {arXiv},
   eprint = &#123;{{ paper.arxiv }}}{% else %}
-  {% if paper.volume %}journal{% else %}booktitle{% endif %} = &#123;{{ paper.venue }}},
-  {% if paper.volume %}
+  {% if paper.volume %}journal{% else %}booktitle{% endif %} = &#123;{{ paper.venue }}},{% if paper.volume %}
   volume = &#123;{{ paper.volume }}},{% endif %}{% if paper.number %}
   number = &#123;{{ paper.number }}},{% endif %}
   pages = &#123;{{ paper.pages }}},

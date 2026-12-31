@@ -38,6 +38,26 @@
     "key": "huang2025roadside"
   },
   {
+    "image": "urbanv2x.jpg",
+    "label": "IEEE ITSC 2025",
+    "title": "UrbanV2X: A Multisensory Vehicle-Infrastructure Dataset for Cooperative Navigation in Urban Areas",
+    "authors": [
+      "Qijun Qin", "Ziqi Zhang", "Yihan Zhong", "Feng Huang", "Xikun Liu", "Runzhi Hu",
+      "Hang Chen", "Wei Hu", "Dongzhe Su", "Jun Zhang", "Hoi-Fung Ng", "Weisong Wen"
+    ],
+    "venue": "IEEE 28th International Conference on Intelligent Transportation Systems",
+    "year": 2025,
+    "doi": "10.1109/ITSC60802.2025.11423762",
+    "alt": "Vehicle and roadside LiDAR point clouds with 3D vehicle annotations in East Kowloon.",
+    "summary": "UrbanV2X combines vehicle and roadside LiDAR with surround cameras, GNSS, inertial measurements and UWB ranging. The release includes three driving sequences from Hong Kong Science Park and CARLA 1.0 maps of both Science Park and East Kowloon.",
+    "resource": "Project",
+    "project": "https://polyu-taslab.github.io/UrbanV2X/",
+    "dataset": "https://huggingface.co/datasets/polyutaslab/UrbanV2X",
+    "maps": "https://huggingface.co/datasets/polyutaslab/UrbanV2X/blob/main/carla/README.md",
+    "pages": "815--822",
+    "key": "qin2025urbanv2x"
+  },
+  {
     "image": "tim.jpg",
     "label": "IEEE TIM 2025",
     "title": "Continuous Error Map-Aided Adaptive Multisensor Integration for Connected Autonomous Vehicles in Urban Scenarios",

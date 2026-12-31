@@ -28,26 +28,28 @@ redirect_from:
 ## News
 
 <dl class="news">
-  <dt>IV 2027</dt>
-  <dd>Our workshop on <a href="https://polyu-taslab.github.io/workshop/iv2027/">Trustworthy Embodied AI for Intelligent Vehicles</a> has been accepted for IEEE IV 2027 in Perth, Australia.</dd>
-  <dt>Aug 2026</dt>
-  <dd>I received the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/award/BestPresentationAward2026.jpg">Best Presentation Award</a> at the CUHK(SZ) × PolyU AI and Intelligent Robotics Workshop.</dd>
-  <dt>2026</dt>
-  <dd>I co-chaired the 5th <a href="https://sites.google.com/view/ivurban2026itsc">Intelligent Vehicle Meets Urban</a> workshop at IEEE ITSC in Naples, Italy.</dd>
-  <dt>2026</dt>
-  <dd>I co-chaired the 1st <a href="https://robotmeetsranging.tech/">Robot Meets GNSS and Ranging for Seamless Autonomy</a> workshop at IEEE ICRA in Vienna, Austria.</dd>
-  <dt>2026</dt>
-  <dd>I co-chaired the 2nd Research Workshop of the Research Centre for Unmanned Autonomous Systems (RCUAS) in Hong Kong.</dd>
-  <dt>2025</dt>
-  <dd>I co-chaired two workshops at IEEE ITSC in Gold Coast, Australia — the 4th <a href="https://sites.google.com/view/ivurban2025itsc">Intelligent Vehicle Meets Urban</a> and <a href="https://wan300.github.io/itsc/">Multimodal Fusion Enabled Embodied Intelligence of Autonomous Driving</a>.</dd>
-  <dt>2025</dt>
-  <dd>I co-chaired the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/poster/RCUAS_poster.jpg">1st RCUAS Research Workshop</a> in Hong Kong.</dd>
-  <dt>2025</dt>
-  <dd>I co-chaired the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/poster/AI4X.jpg">AI for Intelligent Systems</a> plenary session at the inaugural AI4X International Academic Industry Conference in Wuxi, China.</dd>
-  <dt>2025</dt>
-  <dd>IEEE Transactions on Instrumentation and Measurement named me an <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/award/TIM2025.png">Outstanding Reviewer</a>.</dd>
+  <dt>Jun 2027</dt>
+  <dd>The workshop on <a href="https://polyu-taslab.github.io/workshop/iv2027/">Trustworthy Embodied AI for Intelligent Vehicles</a> has been accepted and will take place at IEEE IV 2027 in Perth, Australia.</dd>
+  <dt>Dec 2026</dt>
+  <dd>The <a href="https://huggingface.co/datasets/polyutaslab/UrbanV2X">UrbanV2X dataset</a> and <a href="https://huggingface.co/datasets/polyutaslab/UrbanV2X/blob/main/carla/README.md">CARLA 1.0 maps</a> of Hong Kong Science Park and East Kowloon are now available on Hugging Face.</dd>
+  <dt>15 Sep 2026</dt>
+  <dd>Co-chaired the 5th <a href="https://sites.google.com/view/ivurban2026itsc">Intelligent Vehicle Meets Urban</a> workshop at IEEE ITSC in Naples, Italy.</dd>
+  <dt>22 Aug 2026</dt>
+  <dd>Received the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/award/BestPresentationAward2026.jpg">Best Presentation Award</a> at the CUHK(SZ) × PolyU AI and Intelligent Robotics Workshop.</dd>
+  <dt>5 Jun 2026</dt>
+  <dd>Co-chaired the 1st <a href="https://robotmeetsranging.tech/">Robot Meets GNSS and Ranging for Seamless Autonomy</a> workshop at IEEE ICRA in Vienna, Austria.</dd>
+  <dt>7 May 2026</dt>
+  <dd>Co-chaired the <a href="https://www.polyu.edu.hk/rcuas/news-and-events/event/2026/5/the-2nd-research-workshop-of-the-research-centre-for-unmanned-autonomous-systems/">2nd Research Workshop of the Research Centre for Unmanned Autonomous Systems (RCUAS)</a> in Hong Kong.</dd>
+  <dt>Jan 2026</dt>
+  <dd>Named a <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/award/TIM2025.png">2025 Outstanding Reviewer</a> by IEEE Transactions on Instrumentation and Measurement.</dd>
+  <dt>18 Nov 2025</dt>
+  <dd>Co-chaired two workshops at IEEE ITSC in Gold Coast, Australia — the 4th <a href="https://sites.google.com/view/ivurban2025itsc">Intelligent Vehicle Meets Urban</a> and <a href="https://wan300.github.io/itsc/">Multimodal Fusion Enabled Embodied Intelligence of Autonomous Driving</a>.</dd>
+  <dt>24 Jun 2025</dt>
+  <dd>Co-chaired the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/poster/RCUAS_poster.jpg">1st RCUAS Research Workshop</a> in Hong Kong.</dd>
   <dt>May 2025</dt>
-  <dd>I joined The Hong Kong Polytechnic University as a postdoctoral fellow.</dd>
+  <dd>Joined The Hong Kong Polytechnic University as a postdoctoral fellow.</dd>
+  <dt>12 Apr 2025</dt>
+  <dd>Co-chaired the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/poster/AI4X.jpg">AI for Intelligent Systems</a> plenary session at the inaugural AI4X International Academic Industry Conference in Wuxi, China.</dd>
 </dl>
 
 {% include featured.html %}

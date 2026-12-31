@@ -8,10 +8,6 @@ redirect_from:
 
 See also my [Google Scholar profile]({{ site.author.googlescholar }}).
 
-## Under review
-
-* **Feng Huang**, Qijun Qin, Wei Hu, Kevin Chen, Mengmeng Yang, and Weisong Wen, "Roadside-Aided Drift Correction for Streaming Visual Reconstruction." ([arXiv](https://arxiv.org/abs/2612.48154), [Project](https://github.com/DarrenWong/rsi_recon), [Video](https://youtu.be/1LfM2ltFIs4))
-
 ## Journals
 
 * **Feng Huang**, W. Wen, J. Zhang, and L.-T. Hsu, "Point Wise or Feature Wise? A Benchmark Comparison of Publicly Available Lidar Odometry Algorithms in Urban Canyons," *IEEE Intelligent Transportation Systems Magazine*, doi: 10.1109/MITS.2021.3092731. ([Paper](https://ieeexplore.ieee.org/document/9748891))
@@ -44,7 +40,7 @@ See also my [Google Scholar profile]({{ site.author.googlescholar }}).
 
 * **Huang, F.**, Zhong, Y., Chen, H., Su, D., Wu, J., Wen, W., and Hsu, L. T. "Roadside GNSS Aided Multi-Sensor Integrated System for Vehicle Positioning in Urban Areas," *2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, Hangzhou, China, 2025, pp. 2734-2741, doi: 10.1109/IROS60139.2025.11246475. ([Project](https://github.com/DarrenWong/RSG-GLIO-data))
 
-* Qin, Q., Zhang, Z., Zhong, Y., **Huang, F.**, Liu, X., Hu, R., Chen, H., Hu, W., Su, D., Zhang, J., Ng, H.-F., and Wen, W. "UrbanV2X: A Multisensory Vehicle-Infrastructure Dataset for Cooperative Navigation in Urban Areas," *2025 IEEE 28th International Conference on Intelligent Transportation Systems (ITSC)*, Gold Coast, Australia, 2025, pp. 815-822, doi: 10.1109/ITSC60802.2025.11423762. ([Project](https://polyu-taslab.github.io/UrbanV2X/))
+* Qin, Q., Zhang, Z., Zhong, Y., **Huang, F.**, Liu, X., Hu, R., Chen, H., Hu, W., Su, D., Zhang, J., Ng, H.-F., and Wen, W. "UrbanV2X: A Multisensory Vehicle-Infrastructure Dataset for Cooperative Navigation in Urban Areas," *2025 IEEE 28th International Conference on Intelligent Transportation Systems (ITSC)*, Gold Coast, Australia, 2025, pp. 815-822, doi: 10.1109/ITSC60802.2025.11423762. ([Project](https://polyu-taslab.github.io/UrbanV2X/), [Dataset](https://huggingface.co/datasets/polyutaslab/UrbanV2X), [CARLA 1.0 Maps](https://huggingface.co/datasets/polyutaslab/UrbanV2X/blob/main/carla/README.md))
 
 * Gao, Y., Wen, W., Liu, X., **Huang, F.**, Hu, J., and Su, D. "Enhancing LEO-GNSS Positioning in Urban Canyons: A Factor Graph Optimization Approach with StarLink Simulations," *2025 IEEE 28th International Conference on Intelligent Transportation Systems (ITSC)*, Gold Coast, Australia, 2025, pp. 490-495, doi: 10.1109/ITSC60802.2025.11423756. ([Project](https://github.com/Gao-tech1/GraphGNSSLib_LEO_V1.2))
 
@@ -77,3 +73,7 @@ See also my [Google Scholar profile]({{ site.author.googlescholar }}).
 **Thesis Committee:** Prof. LIU Wei, Prof. KONG Hui, and Prof. Gu Shengfeng
 
 This thesis addresses robust and precise positioning for autonomous systems in urban environments by tackling challenges in LiDAR odometry and GNSS-based navigation. The main contributions are: (1) evaluating LiDAR odometry in dynamic urban canyons and identifying key factors affecting performance; (2) developing learning-based and optimization-based methods to mitigate dynamic object and outlier impacts in LiDAR odometry; and (3) integrating roadside infrastructure, such as LiDAR and GNSS, into multi-sensor frameworks for enhanced positioning accuracy. These advances improve reliable navigation for autonomous driving in challenging urban areas.
+
+## Under review
+
+* **Feng Huang**, Qijun Qin, Wei Hu, Kevin Chen, Mengmeng Yang, and Weisong Wen, "Roadside-Aided Drift Correction for Streaming Visual Reconstruction." ([arXiv](https://arxiv.org/abs/2612.48154), [Project](https://github.com/DarrenWong/rsi_recon), [Video](https://youtu.be/1LfM2ltFIs4))
