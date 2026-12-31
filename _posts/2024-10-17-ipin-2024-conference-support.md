@@ -1,4 +1,5 @@
 ---
+layout: academic
 title: "Conference Supporting Student at IPIN 2024"
 date: 2024-10-17
 permalink: /posts/2024/10/ipin-2024-conference-support/

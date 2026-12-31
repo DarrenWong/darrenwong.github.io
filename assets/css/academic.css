@@ -1,0 +1,146 @@
+@font-face {
+  font-family: Mail;
+  src: url(../fonts/fa-solid-900.woff2);
+}
+@font-face {
+  font-family: Brands;
+  src: url(../fonts/fa-brands-400.woff2);
+}
+:root {
+  --paper: #fff;
+  --ink: #202733;
+  --muted: #566476;
+  --accent: #0967b6;
+  --rule: #dee4ea;
+  --tint: #eaf4fe;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #15191f;
+  --ink: #e7edf4;
+  --muted: #aebccd;
+  --accent: #84c5ff;
+  --rule: #353e49;
+  --tint: #20354a;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.6 "Segoe UI", Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+.wrap { width: min(940px, 90%); margin: auto; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+header { border-bottom: 1px solid var(--rule); }
+.bar, .brand, nav, footer, .contacts, .contacts a, h2 {
+  display: flex;
+  align-items: center;
+}
+.bar { gap: 26px; min-height: 68px; }
+.brand { margin-right: auto; gap: 9px; font-size: 20px; font-weight: 600; }
+.brand svg, nav a[aria-current], header a:hover, button:hover { color: var(--accent); }
+header a, button, article h3 a { color: var(--ink); }
+header a:hover { text-decoration: none; }
+nav { gap: 28px; font-weight: 500; }
+nav a { padding: 21px 0 19px; border-bottom: 2px solid transparent; }
+nav a[aria-current] { border-color: currentColor; }
+button {
+  background: none;
+  border: none;
+  border-left: 1px solid var(--rule);
+  padding: 3px 0 3px 22px;
+  cursor: pointer;
+  line-height: 0;
+}
+button[aria-pressed=true] svg { fill: currentColor; }
+main.wrap { padding: 48px 0 56px; }
+h1, h2, h3 { line-height: 1.25; font-weight: 600; margin: 0; }
+h1 { font-size: 2.5rem; letter-spacing: -.035em; }
+h1 span { font-size: .7em; font-weight: 400; color: var(--muted); }
+h2 {
+  justify-content: space-between;
+  margin: 38px 0 18px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.6rem;
+  letter-spacing: -.02em;
+}
+h2 a { font-size: .94rem; font-weight: 500; letter-spacing: normal; white-space: nowrap; }
+h3 { margin-top: 24px; }
+img { max-width: 100%; height: auto; border-radius: 6px; }
+.profile {
+  display: grid;
+  grid-template-columns: 1fr 24%;
+  gap: 5%;
+  align-items: center;
+}
+.profile img {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  box-shadow: 0 3px 14px #17283e26;
+}
+.position { margin: 5px 0 20px; font-size: 1.1rem; color: var(--muted); }
+.contacts { gap: 8px 20px; flex-wrap: wrap; margin-top: 22px; }
+.contacts a { gap: 6px; font-size: .94rem; font-weight: 500; }
+.contacts i, .contacts span { font-size: 1.25rem; line-height: 1; }
+.mail { font-family: Mail; }
+.github { font-family: Brands; }
+dl, article {
+  display: grid;
+  grid-template-columns: 165px 1fr;
+  gap: 18px 22px;
+}
+.news, article { grid-template-columns: 103px 1fr; row-gap: 12px; }
+dt { font-size: .94rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.news dt { font-weight: 600; }
+dd { margin: 0; }
+article { margin: 22px 0 28px; font-size: .95rem; color: var(--muted); }
+article h3 { margin: 0 0 5px; line-height: 1.4; }
+article strong { color: var(--ink); }
+aside {
+  align-self: start;
+  background: var(--tint);
+  color: var(--accent);
+  border-radius: 4px;
+  text-align: center;
+  font-size: .82rem;
+  font-weight: 600;
+  padding: 3px 7px;
+}
+ul { padding-left: 1.2em; }
+li { margin-bottom: .75em; }
+li::marker { color: var(--accent); }
+hr { display: none; }
+.visitors { max-width: 440px; margin: 36px auto 0; }
+footer { justify-content: space-between; padding: 20px 0; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+
+@media (max-width: 760px) {
+  .bar, nav { gap: 16px; }
+  .brand span { display: none; }
+  button { padding-left: 12px; }
+  main.wrap { padding: 30px 0; }
+  .profile { display: flow-root; }
+  .profile img { float: right; width: min(29%, 155px); margin: 0 0 12px 16px; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.36rem; gap: 12px; }
+  .position { font-size: 1rem; }
+  dl, article { grid-template-columns: 1fr; gap: 4px; }
+  aside { justify-self: start; margin-bottom: 4px; }
+  dd { margin-bottom: 10px; }
+  .news { grid-template-columns: 76px 1fr; gap: 6px 12px; }
+  .news dt { font-size: .87rem; padding-top: 2px; }
+}
+@media (max-width: 480px) {
+  .bar, nav { gap: 12px; font-size: .91rem; }
+  .brand svg { width: 26px; }
+  h1 span { display: block; }
+  .profile p:nth-of-type(2) { clear: both; }
+  .contacts { column-gap: 14px; }
+}
+@media (max-width: 360px) {
+  .bar, nav { gap: 8px; font-size: .84rem; }
+  button { padding-left: 6px; }
+}

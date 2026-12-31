@@ -1,8 +1,7 @@
 ---
-layout: archive
+layout: academic
 title: "Services"
 permalink: /services/
-author_profile: true
 redirect_from:
   - /services
 ---

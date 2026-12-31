@@ -1,8 +1,7 @@
 ---
-layout: single
+layout: academic
 title: "Visiting Ph.D. Exchange at NTU, Singapore"
 permalink: /news/2024/ntu-exchange/
-author_profile: true
 excerpt: "Visiting Ph.D. exchange at Nanyang Technological University, April–October 2024."
 ---
 

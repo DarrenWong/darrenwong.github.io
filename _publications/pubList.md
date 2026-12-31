@@ -1,11 +1,12 @@
 ---
-layout: archive
+layout: academic
 title: "Publications"
 permalink: /publications/
-author_profile: true
 redirect_from:
   - /tpublications
 ---
+
+See also my [Google Scholar profile]({{ site.author.googlescholar }}).
 
 ## Journals
 

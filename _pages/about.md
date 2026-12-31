@@ -1,68 +1,109 @@
 ---
+layout: academic
 permalink: /
-title: "About Me"
-excerpt: "About Me"
-author_profile: true
-redirect_from: 
+title: About
+excerpt: "HUANG Feng (Darren), Postdoctoral Fellow at The Hong Kong Polytechnic University. Research in localization and sensor fusion for autonomous driving."
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Hey, this is HUANG Feng. Welcome to my homepage.
+<section class="profile">
+  <img src="{{ '/images/' | append: site.author.avatar | relative_url }}" alt="HUANG Feng" width="425" height="567">
+  <div>
+    <h1>HUANG Feng <span>(Darren)</span></h1>
+    <p class="position">Postdoctoral Fellow · The Hong Kong Polytechnic University</p>
+    <p>I study <strong>localization and sensor fusion for autonomous driving</strong>. My research focuses on how vehicles can use LiDAR, GNSS and other sensors to navigate dense urban environments.</p>
+    <p>I received my Ph.D. in Aeronautical and Aviation Engineering from PolyU, where I worked with <a href="https://www.polyu.edu.hk/aae/people/academic-staff/dr-hsu-li-ta/">Dr. Li-Ta Hsu</a> and <a href="https://www.polyu.edu.hk/aae/people/academic-staff/dr-wen-weisong/">Dr. Weisong Wen</a> at the <a href="https://www.polyu.edu.hk/aae/ipn-lab/us/index.html">Intelligent Positioning and Navigation Laboratory</a>. In 2024, I visited Nanyang Technological University as a Ph.D. student under <a href="https://dr.ntu.edu.sg/cris/rp/rp00479">Prof. Danwei Wang</a>.</p>
+    <div class="contacts">
+      <a href="mailto:{{ site.author.email }}"><span class="mail" aria-hidden="true">&#xf0e0;</span>Email</a>
+      <a href="{{ site.author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>
+      <a href="https://github.com/{{ site.author.github }}"><span class="github" aria-hidden="true">&#xf09b;</span>GitHub</a>
+      <a href="{{ site.author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a>
+      <a href="{{ site.author.researchgate }}"><i class="ai ai-researchgate" aria-hidden="true"></i>ResearchGate</a>
+    </div>
+  </div>
+</section>
 
-I received my Ph.D degree in the Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University, supervised by [Dr. Li-Ta HSU](https://www.polyu.edu.hk/aae/people/academic-staff/dr-hsu-li-ta/) and [Dr. Weisong WEN](https://www.polyu.edu.hk/aae/people/academic-staff/dr-wen-weisong/) at [Intelligent Positioning and Navigation Laboratory](https://www.polyu.edu.hk/aae/ipn-lab/us/index.html). I was a visiting PhD student with the Nanyang Technological University  School of Electrical and Electronic Engineering (NTU EEE) in 2024, supervised by [Prof. Danwei Wang](https://dr.ntu.edu.sg/cris/rp/rp00479). My research interests including localization and sensor fusion for autonomous driving.
+## News
 
-Before that, I received my bachelor's degree from Shenzhen University in Automation in 2014 and MSc in Electronic Engineering at Hong Kong University of Science and Technology in 2016. I have 3 years of working experience in robotics. 
+<dl class="news">
+  <dt>IV 2027</dt>
+  <dd>Our workshop on <a href="https://polyu-taslab.github.io/workshop/iv2027/">Trustworthy Embodied AI for Intelligent Vehicles</a> has been accepted for IEEE IV 2027 in Perth, Australia.</dd>
+  <dt>Aug 2026</dt>
+  <dd>I received the <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/award/BestPresentationAward2026.jpg">Best Presentation Award</a> at the CUHK(SZ) × PolyU AI and Intelligent Robotics Workshop.</dd>
+  <dt>2026</dt>
+  <dd>I co-chaired workshops at <a href="https://robotmeetsranging.tech/">IEEE ICRA</a> in Vienna and <a href="https://sites.google.com/view/ivurban2026itsc">IEEE ITSC</a> in Naples.</dd>
+  <dt>2025</dt>
+  <dd>IEEE Transactions on Instrumentation and Measurement named me an <a href="https://raw.githubusercontent.com/DarrenWong/darrenwong.github.io/refs/heads/master/_data/award/TIM2025.png">Outstanding Reviewer</a>.</dd>
+  <dt>May 2025</dt>
+  <dd>I joined The Hong Kong Polytechnic University as a postdoctoral fellow.</dd>
+</dl>
 
-Education
-======
-* The Hong Kong Polytechnic University
-  * 2021.01 - 2025.04
-  * Ph.D in the Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University
+<h2>Selected Publications <a href="{{ '/publications/' | relative_url }}">View all →</a></h2>
 
-* Nanyang Technological University
-  * 2024.04 - 2024.10
-  * Visiting Ph.D student in the School of Electrical and Electronic Engineering (EEE)
-  * [Exchange photos and details]({{ '/news/2024/ntu-exchange/' | relative_url }})
+<article>
+  <aside>IEEE TIM</aside>
+  <div>
+    <h3><a href="https://ieeexplore.ieee.org/document/11015522">Continuous Error Map Aided Adaptive Multi-Sensor Integration for Connected Autonomous Vehicles in Urban Scenarios</a></h3>
+    <strong>F. Huang</strong>, W. Wen, G. Zhang, D. Su, and Y. Huang<br>
+    <em>IEEE Transactions on Instrumentation and Measurement</em>, 2025<br>
+    <a href="https://ieeexplore.ieee.org/document/11015522">Paper</a> · <a href="https://github.com/DarrenWong/continuous_error_map">Code</a>
+  </div>
+</article>
 
-* The Hong Kong University of Science and Technology
-  * 2015.09 - 2016.11 
-  * M.Sc in Electronic Engineering
+<article>
+  <aside>IEEE TIV</aside>
+  <div>
+    <h3><a href="https://ieeexplore.ieee.org/document/10337805">Dynamic Object-aware LiDAR Odometry Aided by Weightings Optimization in Dense Urban Areas</a></h3>
+    <strong>Feng Huang</strong>, Weisong Wen, J. Zhang, Chaoqun Wang, and Li-Ta Hsu<br>
+    <em>IEEE Transactions on Intelligent Vehicles</em><br>
+    <a href="https://ieeexplore.ieee.org/document/10337805">Paper</a> · <a href="https://github.com/DarrenWong/code_for_dynaLO">Code</a>
+  </div>
+</article>
 
-* Shenzhen University
-  * 2010.09 - 2014.06 
-  * B.Eng in Automation
+<article>
+  <aside>NAVIGATION</aside>
+  <div>
+    <h3><a href="https://doi.org/10.33012/navi.602">Hong Kong UrbanNav: An Open-Source Multisensory Dataset for Benchmarking Urban Navigation Algorithms</a></h3>
+    L.-T. Hsu, <strong>F. Huang</strong>, H.-F. Ng, G. Zhang, Y. Zhong, X. Bai, and W. Wen<br>
+    <em>NAVIGATION</em>, 2023<br>
+    <a href="https://doi.org/10.33012/navi.602">Paper</a> · <a href="https://github.com/IPNL-POLYU/UrbanNavDataset">Dataset</a>
+  </div>
+</article>
 
+## Education
 
-Working Experience
-======
-* Postdoctoral Fellow in HKPolyU
-  * 2025-05 - Present
+<dl>
+  <dt>Jan 2021 – Apr 2025</dt>
+  <dd><strong>The Hong Kong Polytechnic University</strong><br>Ph.D. in Aeronautical and Aviation Engineering</dd>
+  <dt>Apr – Oct 2024</dt>
+  <dd><strong>Nanyang Technological University</strong><br>Visiting Ph.D. student, School of Electrical and Electronic Engineering · <a href="{{ '/news/2024/ntu-exchange/' | relative_url }}">Exchange photos</a></dd>
+  <dt>Sep 2015 – Nov 2016</dt>
+  <dd><strong>The Hong Kong University of Science and Technology</strong><br>M.Sc. in Electronic Engineering</dd>
+  <dt>Sep 2010 – Jun 2014</dt>
+  <dd><strong>Shenzhen University</strong><br>B.Eng. in Automation</dd>
+</dl>
 
-* Research Assistant in HKPolyU
-  * 2020-07 - 2020-12
+## Experience
 
-* Engineer in Planning and Control, PerceptIn 
-  * 2017-10 - 2020-06
-  * We developed two-seats and eight-seats autonomous vehicle, which targeting in lowspeed scenarios with collision-free. 
+<dl>
+  <dt>May 2025 – Present</dt>
+  <dd><strong>Postdoctoral Fellow</strong> · The Hong Kong Polytechnic University</dd>
+  <dt>Jul – Dec 2020</dt>
+  <dd><strong>Research Assistant</strong> · The Hong Kong Polytechnic University</dd>
+  <dt>Oct 2017 – Jun 2020</dt>
+  <dd><strong>Planning and Control Engineer</strong> · PerceptIn<br>I helped develop two- and eight-seat autonomous vehicles for low-speed driving and collision avoidance.</dd>
+  <dt>Jul 2016 – Sep 2017</dt>
+  <dd><strong>IoT Project Intern</strong> · CT Division, ASTRI<br>I worked on Hong Kong’s first C-V2X demonstration and presented it at ITSHK 2017.</dd>
+</dl>
 
-* Project Intern of IoT, Division of CT, ASTRI
-  * 2016-07 - 2017-09
-  * Co-working for the first C-V2X demo in Hong Kong and presented in ITSHK 2017 with good response.
+## Activities
 
-Activities
-======
-* I love playing tennis, used to be the minister at Tennis Club in Shenzhen University, Organized some events, such as recruiting new members, holding SZU "President Cup" Tennis Competition, etc.
+I love playing tennis. As a club officer at Shenzhen University, I recruited new members and helped organize the President’s Cup tennis tournament.
 
-* Volunteer in Yim Tin Tsai, SaiKung of HKUST program and 26th Summer Universiade, Shenzhen, awarded the Silver award of Outstanding Volunteer by Futian Department Of Volunteers.
+I volunteered in Yim Tin Tsai, Sai Kung, through HKUST and at the 26th Summer Universiade in Shenzhen. I received the Silver Award for Outstanding Volunteers from the Futian Department of Volunteers.
 
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="20" style="border: none;">
-  <tbody style="border: none;">
-    <tr style="border: none;">
-      <td width="100%" align="middle" style="border: none;">
-      <p align="center">
-        <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=38niPHspvygAjo658hWDb6QHLd2m8Ex3wl_463qmPmo&cl=ffffff&w=a"></script>
-      </p></td>
-    </tr>
-  </tbody>
-</table>
+<div class="visitors">
+  <script id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=38niPHspvygAjo658hWDb6QHLd2m8Ex3wl_463qmPmo&amp;cl=ffffff&amp;w=a"></script>
+</div>
