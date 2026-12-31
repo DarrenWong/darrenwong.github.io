@@ -43,6 +43,16 @@ redirect_from:
 <h2>Selected Publications <a href="{{ '/publications/' | relative_url }}">View all →</a></h2>
 
 <article>
+  <aside>IROS 2025</aside>
+  <div>
+    <h3><a href="https://doi.org/10.1109/IROS60139.2025.11246475">Roadside GNSS Aided Multi-Sensor Integrated System for Vehicle Positioning in Urban Areas</a></h3>
+    <strong>F. Huang</strong>, Y. Zhong, H. Chen, D. Su, J. Wu, W. Wen, and L.-T. Hsu<br>
+    <em>IEEE/RSJ International Conference on Intelligent Robots and Systems</em>, 2025<br>
+    <a href="https://doi.org/10.1109/IROS60139.2025.11246475">Paper</a> · <a href="https://github.com/DarrenWong/RSG-GLIO-data">Project</a>
+  </div>
+</article>
+
+<article>
   <aside>IEEE TIM</aside>
   <div>
     <h3><a href="https://ieeexplore.ieee.org/document/11015522">Continuous Error Map Aided Adaptive Multi-Sensor Integration for Connected Autonomous Vehicles in Urban Scenarios</a></h3>
